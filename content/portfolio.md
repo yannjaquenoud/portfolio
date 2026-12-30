@@ -21,7 +21,7 @@
 |---|---|---|---|
 | GEOINFII-1 | Projet individuel du cours de géoinformatique II (2026). Importation des fichiers geopackage (.GPKG) dans le notebook maître Python du projet et création des couches nécessaires à l'élaboration du projet. | Sélectionner uniquement la région d'intérêt pour le projet (Suisse romande).  | Notebook maître Python disponible sur ce site web.  |
 | GEOINFII-4 | Projet individuel du cours de géoinformatique II (2026).  Prétraitement des données de stations météo. | Trouver un nombre suffisant de stations avec des données fiables en fonction des variables explicatives retenues et de rajouter des variables topographiques. | Notebook maître Python et rapport du projet disponibles sur ce site web. |
-|  EXCUCARTGEOM-1 | Rapport d'excursion (2026).  | Interprétation et analyse des raisons des formes géomorphologiques du paysage   | Rapport et carte produite. |
+|  EXCUCARTGEOM-1 | Rapport d'excursion (2026).  | Interprétation et analyse des raisons des formes géomorphologiques du paysage.   | Rapport et carte produite. |
 ---
 
 *Arbre des connaissances, état au 21 octobre 2026 · [gse-sondage.unil.ch/quiz-rentree-fgse/arbre/](https://gse-sondage.unil.ch/quiz-rentree-fgse/arbre/)*
